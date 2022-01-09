@@ -24,6 +24,10 @@ Location refers to the current in-game location of the player character. Because
 
 World refers to the player's current world. Clients will broadcast a world change *as it happens*.
 
+### Coming Soon...
+
+XP gains, current activity, and much more...
+
 ## Server
 
 The server does not do nearly as much as the client, simply relaying data broadcast by a connected client. Most of its responsibilities exist to allow for broadcast fallbacks.
